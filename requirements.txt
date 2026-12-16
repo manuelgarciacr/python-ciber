@@ -4,5 +4,7 @@
 #
 #    pip-compile requirements.in
 #
+bcrypt==5.1.0
+    # via -r requirements.in
 psutil==7.2.2
     # via -r requirements.in
